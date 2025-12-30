@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #3d2246;
+    user-select: none;
+}
+/* "Carcaça" da calculadora */
+.calculator {
+    background-color: #c9895f;
+    border-radius: 20px;
+    width: 320px;
+    padding: 20px;
+}
+/* Tela da calculadora */
+.display {
+    background-color: #645c5c;
+    color: #fff;
+    font-size: 2rem;
+    text-align: right;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+/* Alinhamento dos botões da calculadora */
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+/* Estilização dos botões genéricos */
+.botoes button {
+    padding: 20px;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    border: none;
+    background-color: #f0f0f0;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+/* Quando colocar mouse em cima ele escurece */
+.botoes button:hover {
+    background-color: #e0e0e0;
+}
+/* Quando clica ele pula */
+.botoes button:active {
+    transform: scale(0.95);
+}
+/* Estilização dos operadores */
+.botoes .operador {
+    background-color: #f9a825;
+    color: white;
+}
+/* Mouse hover dos operadores */
+.botoes .operador:hover {
+    background-color: #f57f17;
+}
+/* Estlização do = */
+.botoes .igual {
+    background-color: #1e88e5;
+    color: white;
+    grid-column: span 2;
+}
+/* Mouse hover do = */
+.botoes .igual:hover {
+    background-color: #1565c0;
+}
+/* Estilização do "apagar" */
+.botoes .apagar {
+    background-color: #e53935;
+    color: white;
+    grid-column: span 2;
+}
+/* Mouse hover do "apagar" */
+.botoes .apagar:hover {
+    background-color: #d32f2f;
+}
