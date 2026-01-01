@@ -72,7 +72,7 @@ body {
 .botoes .apagar {
     background-color: #e53935;
     color: white;
-    grid-column: span 2;
+    grid-column: span 3;
 }
 /* Mouse hover do "apagar" */
 .botoes .apagar:hover {
